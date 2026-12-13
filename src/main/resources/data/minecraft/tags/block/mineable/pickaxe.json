@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "mercurium:aurum_block",
+    "mercurium:ferrum_ore",
+    "mercurium:deepslate_ferrum_ore",
+    "mercurium:ferrum_block",
+    "mercurium:rose_gold_block",
+    "mercurium:raw_ferrum_block"
+  ]
+}

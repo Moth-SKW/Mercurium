@@ -1,0 +1,33 @@
+{
+  "parent": "mercurium:rosey",
+  "criteria": {
+    "rose_gold_armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mercurium:rose_gold_helmet",
+              "mercurium:rose_gold_chestplate",
+              "mercurium:rose_gold_leggings",
+              "mercurium:rose_gold_boots"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "advancements.mercurium.floral_suit.title"
+    },
+    "description": {
+      "translate": "advancements.mercurium.floral_suit.description"
+    },
+    "icon": {
+      "id": "mercurium:rose_gold_chestplate",
+      "count": 1
+    }
+  },
+  "sends_telemetry_event": true
+}

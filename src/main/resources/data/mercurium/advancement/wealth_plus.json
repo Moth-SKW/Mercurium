@@ -1,0 +1,32 @@
+{
+  "parent": "mercurium:wealth",
+  "criteria": {
+    "aurum_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mercurium:aurum",
+              "mercurium:aurum_block"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "frame": "goal",
+    "title": {
+      "translate": "advancements.mercurium.wealth_plus.title"
+    },
+    "description": {
+      "translate": "advancements.mercurium.wealth_plus.description"
+    },
+    "icon": {
+      "id": "mercurium:aurum",
+      "count": 1
+    }
+  },
+  "sends_telemetry_event": true
+}

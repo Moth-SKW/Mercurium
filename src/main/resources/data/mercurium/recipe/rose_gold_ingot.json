@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:ingots/copper",
+    "#c:ingots/gold"
+  ],
+  "result": {
+    "id": "mercurium:rose_gold_ingot"
+  }
+}

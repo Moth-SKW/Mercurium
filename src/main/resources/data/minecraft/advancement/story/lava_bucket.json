@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:story/upgrade_tools",
+  "criteria": {
+    "lava_bucket": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:lava_bucket"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:lava_bucket",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.story.lava_bucket.title"
+    },
+    "description": {
+      "translate": "advancements.story.lava_bucket.description"
+    }
+  },
+  "requirements": [
+    [
+      "lava_bucket"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

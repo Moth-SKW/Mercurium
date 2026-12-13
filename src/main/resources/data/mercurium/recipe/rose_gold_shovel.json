@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "R": "#c:ingots/rose_gold",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "R",
+    "S",
+    "S"
+  ],
+  "result": {
+    "id": "mercurium:rose_gold_shovel"
+  }
+}

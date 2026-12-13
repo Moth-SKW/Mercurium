@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mercurium:raw_ferrum_block"
+  ],
+  "result": {
+    "id": "mercurium:raw_ferrum",
+    "count": 9
+  }
+}

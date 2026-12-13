@@ -1,0 +1,26 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "misc",
+    "key":  {
+                "#":  "minecraft:amethyst_shard",
+                "C":  "minecraft:sandstone",
+                "S":  "more_armor_trims:storm_armor_trim_smithing_template"
+            },
+    "pattern":  [
+                    "#S#",
+                    "#C#",
+                    "###"
+                ],
+    "result":  {
+                   "count":  2,
+                   "id":  "more_armor_trims:storm_armor_trim_smithing_template"
+               },
+    "fabric:load_conditions":  [
+                                   {
+                                       "condition":  "fabric:all_mods_loaded",
+                                       "values":  [
+                                                      "more_armor_trims"
+                                                  ]
+                                   }
+                               ]
+}

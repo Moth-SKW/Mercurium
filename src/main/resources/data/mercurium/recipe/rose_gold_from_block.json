@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mercurium:rose_gold_block"
+  ],
+  "result": {
+    "id": "mercurium:rose_gold_ingot",
+    "count": 9
+  }
+}

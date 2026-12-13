@@ -1,0 +1,59 @@
+{
+  "parent": "mercurium:ferrum_age",
+  "criteria": {
+    "ferrum_sword": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "mercurium:ferrum_sword" }] }
+    },
+    "ferrum_axe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "mercurium:ferrum_axe" }] }
+    },
+    "ferrum_spear": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "mercurium:ferrum_spear" }] }
+    },
+    "ferrum_helmet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "mercurium:ferrum_helmet" }] }
+    },
+    "ferrum_chestplate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "mercurium:ferrum_chestplate" }] }
+    },
+    "ferrum_leggings": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "mercurium:ferrum_leggings" }] }
+    },
+    "ferrum_boots": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "mercurium:ferrum_boots" }] }
+    }
+  },
+  "requirements": [
+    ["ferrum_sword"],
+    ["ferrum_axe"],
+    ["ferrum_spear"],
+    ["ferrum_helmet"],
+    ["ferrum_chestplate"],
+    ["ferrum_leggings"],
+    ["ferrum_boots"]
+  ],
+  "display": {
+    "frame": "challenge",
+    "title": {
+      "translate": "advancements.mercurium.metallic_arsenal.title"
+    },
+    "description": {
+      "translate": "advancements.mercurium.metallic_arsenal.description"
+    },
+    "icon": {
+      "id": "mercurium:ferrum_spear",
+      "count": 1
+    }
+  },
+  "rewards": {
+    "experience": 100
+  },
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,21 @@
+{
+  "parent": "mercurium:copper_armor",
+  "criteria": {
+    "sword": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "minecraft:copper_sword" }] } },
+    "axe": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "minecraft:copper_axe" }] } },
+    "spear": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "minecraft:copper_spear" }] } },
+    "helmet": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "minecraft:copper_helmet" }] } },
+    "chestplate": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "minecraft:copper_chestplate" }] } },
+    "leggings": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "minecraft:copper_leggings" }] } },
+    "boots": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "minecraft:copper_boots" }] } }
+  },
+  "requirements": [["sword"], ["axe"], ["spear"], ["helmet"], ["chestplate"], ["leggings"], ["boots"]],
+  "display": {
+    "frame": "goal",
+    "icon": { "id": "minecraft:copper_spear", "count": 1 },
+    "title": { "translate": "advancements.mercurium.copper_arsenal.title" },
+    "description": { "translate": "advancements.mercurium.copper_arsenal.description" }
+  },
+  "rewards": { "experience": 100 },
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:story/mine_diamond",
+  "criteria": {
+    "ancient_debris": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "minecraft:ancient_debris" }] }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:ancient_debris",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.nether.obtain_ancient_debris.title"
+    },
+    "description": {
+      "translate": "advancements.nether.obtain_ancient_debris.description"
+    }
+  },
+  "requirements": [
+    [
+      "ancient_debris"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

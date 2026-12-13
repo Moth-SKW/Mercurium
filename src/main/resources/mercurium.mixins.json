@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "package": "moth.mercurium.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BlockMixin",
+    "EntityMixin",
+    "ExperienceOrbEntityMixin",
+    "IgniteEnchantmentEffectMixin",
+    "LivingEntityMixin",
+    "PiglinBrainInvoker",
+    "PiglinBrainMixin",
+    "PlayerEntityMixin",
+    "ServerPlayerInteractionManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

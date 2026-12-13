@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:story/iron_tools",
+  "criteria": {
+    "ferrum_pickaxe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mercurium:ferrum_pickaxe"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "advancements.mercurium.ferrum_pick.title"
+    },
+    "description": {
+      "translate": "advancements.mercurium.ferrum_pick.description"
+    },
+    "icon": {
+      "id": "mercurium:ferrum_pickaxe",
+      "count": 1
+    }
+  },
+  "sends_telemetry_event": true
+}

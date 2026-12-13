@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "mercurium",
+  "version": "${version}",
+  "name": "Mercurium",
+  "icon": "icon.png",
+  "description": "A Fabric mod that expands Minecraft with new Metals to add more niche gameplay styles.",
+  "authors": [
+    "Moth"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "java": ">=21",
+    "minecraft": "~${minecraft_version}",
+    "fabric-api": ">=${fabric_version}",
+    "butterfly_api": ">=${butterfly_api_version}"
+  },
+  "suggests": {
+    "more_armor_trims": "*",
+    "tool_trims": "*"
+  },
+  "entrypoints": {
+    "main": [
+      "moth.mercurium.MercuriumMod"
+    ]
+  },
+  "mixins": [
+    "mercurium.mixins.json"
+  ],
+  "custom": {
+    "modrinth": {
+      "project_id": "vybrY4Pv"
+    },
+    "loom:mods": [
+      {
+        "name": "Mercurium",
+        "value": "mercurium"
+      }
+    ]
+  }
+}

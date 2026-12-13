@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "mercurium:ferrum_shovel",
+    "mercurium:ferrum_pickaxe",
+    "mercurium:ferrum_axe",
+    "mercurium:ferrum_hoe",
+    "mercurium:rose_gold_shovel",
+    "mercurium:rose_gold_pickaxe",
+    "mercurium:rose_gold_axe",
+    "mercurium:rose_gold_hoe"
+  ]
+}

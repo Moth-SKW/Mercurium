@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "#c:storage_blocks/aurum",
+    "#c:storage_blocks/ferrum",
+    "#c:storage_blocks/raw_ferrum",
+    "#c:storage_blocks/rose_gold"
+  ]
+}

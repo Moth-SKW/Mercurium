@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_discovery_item": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mercurium:aurum"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_discovery_item"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mercurium:aurum_block",
+      "mercurium:aurum_nugget",
+      "mercurium:netherite_ingot_from_aurum",
+      "mercurium:enchanted_golden_apple",
+      "mercurium:enchanted_golden_carrot",
+      "mercurium:enchanted_golden_potato",
+      "mercurium:enchanted_golden_beetroot",
+      "mercurium:enchanted_golden_glow_berries",
+      "mercurium:enchanted_golden_sweet_berries",
+      "mercurium:enchanted_glistering_melon_slice"
+    ]
+  }
+}

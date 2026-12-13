@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mercurium:aurum_block"
+  ],
+  "result": {
+    "id": "mercurium:aurum",
+    "count": 9
+  }
+}

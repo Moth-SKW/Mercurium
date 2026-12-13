@@ -1,0 +1,21 @@
+{
+  "parent": "minecraft:story/iron_tools",
+  "criteria": {
+    "sword": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "minecraft:iron_sword" }] } },
+    "axe": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "minecraft:iron_axe" }] } },
+    "spear": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "minecraft:iron_spear" }] } },
+    "helmet": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "minecraft:iron_helmet" }] } },
+    "chestplate": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "minecraft:iron_chestplate" }] } },
+    "leggings": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "minecraft:iron_leggings" }] } },
+    "boots": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "minecraft:iron_boots" }] } }
+  },
+  "requirements": [["sword"], ["axe"], ["spear"], ["helmet"], ["chestplate"], ["leggings"], ["boots"]],
+  "display": {
+    "frame": "goal",
+    "icon": { "id": "minecraft:iron_spear", "count": 1 },
+    "title": { "translate": "advancements.mercurium.iron_arsenal.title" },
+    "description": { "translate": "advancements.mercurium.iron_arsenal.description" }
+  },
+  "rewards": { "experience": 100 },
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "mercurium:aurum",
+    "mercurium:aurum_nugget",
+    "mercurium:aurum_block",
+    "mercurium:rose_gold_ingot",
+    "#mercurium:enchanted_golden_foods"
+  ]
+}

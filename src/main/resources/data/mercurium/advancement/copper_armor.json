@@ -1,0 +1,33 @@
+{
+  "parent": "mercurium:copper_age",
+  "criteria": {
+    "copper_armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:copper_helmet",
+              "minecraft:copper_chestplate",
+              "minecraft:copper_leggings",
+              "minecraft:copper_boots"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:copper_chestplate",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.mercurium.copper_armor.title"
+    },
+    "description": {
+      "translate": "advancements.mercurium.copper_armor.description"
+    }
+  },
+  "sends_telemetry_event": true
+}

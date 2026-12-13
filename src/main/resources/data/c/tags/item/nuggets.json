@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#c:nuggets/aurum",
+    "#c:nuggets/ferrum",
+    "#c:nuggets/rose_gold"
+  ]
+}

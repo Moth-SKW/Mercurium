@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:enchanted_golden_apple",
+    "mercurium:enchanted_golden_carrot",
+    "mercurium:enchanted_golden_potato",
+    "mercurium:enchanted_golden_beetroot",
+    "mercurium:enchanted_golden_glow_berries",
+    "mercurium:enchanted_golden_sweet_berries",
+    "mercurium:enchanted_glistering_melon_slice"
+  ]
+}

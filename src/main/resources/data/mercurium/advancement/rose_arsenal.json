@@ -1,0 +1,59 @@
+{
+  "parent": "mercurium:floral_suit",
+  "criteria": {
+    "rose_gold_sword": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "mercurium:rose_gold_sword" }] }
+    },
+    "rose_gold_axe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "mercurium:rose_gold_axe" }] }
+    },
+    "rose_gold_spear": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "mercurium:rose_gold_spear" }] }
+    },
+    "rose_gold_helmet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "mercurium:rose_gold_helmet" }] }
+    },
+    "rose_gold_chestplate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "mercurium:rose_gold_chestplate" }] }
+    },
+    "rose_gold_leggings": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "mercurium:rose_gold_leggings" }] }
+    },
+    "rose_gold_boots": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "mercurium:rose_gold_boots" }] }
+    }
+  },
+  "requirements": [
+    ["rose_gold_sword"],
+    ["rose_gold_axe"],
+    ["rose_gold_spear"],
+    ["rose_gold_helmet"],
+    ["rose_gold_chestplate"],
+    ["rose_gold_leggings"],
+    ["rose_gold_boots"]
+  ],
+  "display": {
+    "frame": "challenge",
+    "title": {
+      "translate": "advancements.mercurium.rose_arsenal.title"
+    },
+    "description": {
+      "translate": "advancements.mercurium.rose_arsenal.description"
+    },
+    "icon": {
+      "id": "mercurium:rose_gold_spear",
+      "count": 1
+    }
+  },
+  "rewards": {
+    "experience": 100
+  },
+  "sends_telemetry_event": true
+}

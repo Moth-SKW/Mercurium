@@ -1,0 +1,33 @@
+{
+  "parent": "mercurium:wealth",
+  "criteria": {
+    "golden_armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:golden_helmet",
+              "minecraft:golden_chestplate",
+              "minecraft:golden_leggings",
+              "minecraft:golden_boots"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:golden_chestplate",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.mercurium.golden_armor.title"
+    },
+    "description": {
+      "translate": "advancements.mercurium.golden_armor.description"
+    }
+  },
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "mercurium:metallurgy/root",
+  "criteria": {
+    "copper_ingot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:copper_ingot"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "advancements.mercurium.copper_age.title"
+    },
+    "description": {
+      "translate": "advancements.mercurium.copper_age.description"
+    },
+    "icon": {
+      "id": "minecraft:copper_ingot",
+      "count": 1
+    }
+  },
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:story/obtain_armor",
+  "criteria": {
+    "ferrum_armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mercurium:ferrum_helmet",
+              "mercurium:ferrum_chestplate",
+              "mercurium:ferrum_leggings",
+              "mercurium:ferrum_boots"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "advancements.mercurium.plate_up.title"
+    },
+    "description": {
+      "translate": "advancements.mercurium.plate_up.description"
+    },
+    "icon": {
+      "id": "mercurium:ferrum_chestplate",
+      "count": 1
+    }
+  },
+  "sends_telemetry_event": true
+}

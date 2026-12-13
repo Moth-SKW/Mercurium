@@ -1,0 +1,217 @@
+plugins {
+    id 'fabric-loom' version '1.17.21'
+    id 'maven-publish'
+}
+
+group = project.property('maven_group')
+version = project.property('mod_version')
+
+def minecraftVersion = project.property('minecraft_version')
+def yarnMappings = project.property('yarn_mappings')
+def loaderVersion = project.property('loader_version')
+def fabricVersion = project.property('fabric_version')
+def butterflyApiVersion = project.property('butterfly_api_version')
+
+base {
+    archivesName = project.property('archives_base_name')
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        name = "Fabric"
+        url = 'https://maven.fabricmc.net/'
+    }
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = "Modrinth"
+                url = "https://api.modrinth.com/maven"
+            }
+        }
+        filter {
+            includeGroup "maven.modrinth"
+        }
+    }
+}
+
+def animatedItemResources = [
+        [namespace: "mercurium", name: "aurum", parent: "minecraft:item/generated"],
+        [namespace: "mercurium", name: "aurum_nugget", parent: "minecraft:item/generated"],
+        [namespace: "mercurium", name: "enchanted_golden_carrot", parent: "minecraft:item/generated"],
+        [namespace: "mercurium", name: "enchanted_golden_beetroot", parent: "minecraft:item/generated"],
+        [namespace: "mercurium", name: "enchanted_golden_glow_berries", parent: "minecraft:item/generated"],
+        [namespace: "mercurium", name: "enchanted_golden_potato", parent: "minecraft:item/generated"],
+        [namespace: "mercurium", name: "enchanted_golden_sweet_berries", parent: "minecraft:item/generated"],
+        [namespace: "mercurium", name: "enchanted_glistering_melon_slice", parent: "minecraft:item/generated"],
+        [namespace: "minecraft", name: "enchanted_golden_apple", parent: "minecraft:item/generated"]
+]
+def generatedAnimatedItemResources = layout.buildDirectory.dir("generated/resources/animated_items")
+def generateAnimatedItemResources = tasks.register("generateAnimatedItemResources") {
+    inputs.property("animatedItemResources", animatedItemResources.collect { "${it.namespace}:${it.name}:${it.parent}" }.join(";"))
+    outputs.dir(generatedAnimatedItemResources)
+    doLast {
+        def root = generatedAnimatedItemResources.get().asFile
+        delete(root)
+        animatedItemResources.each { item ->
+            def namespace = item.namespace
+            def name = item.name
+            def modelFile = new File(root, "assets/${namespace}/models/item/${name}.json")
+            modelFile.parentFile.mkdirs()
+            modelFile.text = """{
+  "parent": "${item.parent}",
+  "textures": {
+    "layer0": "${namespace}:item/${name}"
+  }
+}
+"""
+
+            def mcmetaFile = new File(root, "assets/${namespace}/textures/item/${name}.png.mcmeta")
+            mcmetaFile.parentFile.mkdirs()
+            mcmetaFile.text = """{
+  "animation": {
+    "frametime": 5
+  }
+}
+"""
+        }
+    }
+}
+
+def simpleItemAssetNames = [
+        "aurum",
+        "aurum_nugget",
+        "enchanted_golden_carrot",
+        "enchanted_golden_beetroot",
+        "enchanted_golden_glow_berries",
+        "golden_potato",
+        "enchanted_golden_potato",
+        "golden_sweet_berries",
+        "enchanted_golden_sweet_berries",
+        "golden_glow_berries",
+        "enchanted_golden_glow_berries",
+        "golden_beetroot",
+        "enchanted_golden_beetroot",
+        "enchanted_glistering_melon_slice",
+        "raw_ferrum",
+        "ferrum",
+        "ferrum_nugget",
+        "ferrum_sword",
+        "ferrum_shovel",
+        "ferrum_pickaxe",
+        "ferrum_axe",
+        "ferrum_hoe",
+        "ferrum_helmet",
+        "ferrum_chestplate",
+        "ferrum_leggings",
+        "ferrum_boots",
+        "rose_gold_ingot",
+        "rose_gold_nugget",
+        "rose_gold_block",
+        "rose_gold_sword",
+        "rose_gold_shovel",
+        "rose_gold_pickaxe",
+        "rose_gold_axe",
+        "rose_gold_hoe",
+        "rose_gold_helmet",
+        "rose_gold_chestplate",
+        "rose_gold_leggings",
+        "rose_gold_boots",
+        "minecraft:enchanted_golden_apple",
+        "aurum_block",
+        "ferrum_ore",
+        "deepslate_ferrum_ore",
+        "ferrum_block",
+        "raw_ferrum_block"
+]
+def generatedSimpleItemAssets = layout.buildDirectory.dir("generated/resources/simple_item_assets")
+def generateSimpleItemAssets = tasks.register("generateSimpleItemAssets") {
+    inputs.property("simpleItemAssetNames", simpleItemAssetNames.join(";"))
+    outputs.dir(generatedSimpleItemAssets)
+    doLast {
+        def root = generatedSimpleItemAssets.get().asFile
+        delete(root)
+        simpleItemAssetNames.each { rawName ->
+            def parts = rawName.contains(":") ? rawName.split(":", 2) : ["mercurium", rawName]
+            def namespace = parts[0]
+            def name = parts[1]
+            def assetFile = new File(root, "assets/${namespace}/items/${name}.json")
+            assetFile.parentFile.mkdirs()
+            assetFile.text = """{
+  "model": {
+    "type": "minecraft:model",
+    "model": "${namespace}:item/${name}"
+  }
+}
+"""
+        }
+    }
+}
+
+sourceSets {
+    main {
+        resources.srcDir(generatedAnimatedItemResources)
+        resources.srcDir(generatedSimpleItemAssets)
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraftVersion}"
+    mappings "net.fabricmc:yarn:${yarnMappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${loaderVersion}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${fabricVersion}"
+    modImplementation "maven.modrinth:butterfly-api:${butterflyApiVersion}"
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+    withSourcesJar()
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.compilerArgs.addAll(["-Xlint:deprecation"])
+}
+
+processResources {
+    dependsOn generateAnimatedItemResources, generateSimpleItemAssets
+    inputs.property "version", project.version
+    inputs.property "minecraft_version", minecraftVersion
+    inputs.property "loader_version", loaderVersion
+    inputs.property "fabric_version", fabricVersion
+    inputs.property "butterfly_api_version", butterflyApiVersion
+
+    filesMatching("fabric.mod.json") {
+        expand(
+                "version": project.version,
+                "minecraft_version": minecraftVersion,
+                "loader_version": loaderVersion,
+                "fabric_version": fabricVersion,
+                "butterfly_api_version": butterflyApiVersion
+        )
+    }
+}
+
+tasks.named("sourcesJar") {
+    dependsOn generateAnimatedItemResources, generateSimpleItemAssets
+}
+
+jar {
+    from("LICENSE") {
+        rename { "${it}_${base.archivesName.get()}" }
+    }
+}
+
+publishing {
+    publications {
+        mavenJava(MavenPublication) {
+            artifactId = project.property('archives_base_name')
+            from components.java
+        }
+    }
+    repositories {
+        mavenLocal()
+    }
+}

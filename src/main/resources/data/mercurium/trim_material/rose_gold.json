@@ -1,0 +1,10 @@
+{
+  "asset_name": "rose_gold",
+  "description": {
+    "color": "#E5A0A0",
+    "translate": "trim_material.mercurium.rose_gold"
+  },
+  "override_armor_assets": {
+    "minecraft:gold": "rose_gold_darker"
+  }
+}

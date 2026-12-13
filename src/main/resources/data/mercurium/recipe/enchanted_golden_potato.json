@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "food",
+  "key": {
+    "I": "mercurium:aurum",
+    "N": "mercurium:aurum_nugget",
+    "P": "mercurium:golden_potato"
+  },
+  "pattern": [
+    "NIN",
+    "IPI",
+    "NIN"
+  ],
+  "result": {
+    "id": "mercurium:enchanted_golden_potato"
+  },
+  "show_notification": true
+}

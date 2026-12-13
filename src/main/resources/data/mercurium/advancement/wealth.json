@@ -1,0 +1,28 @@
+{
+  "parent": "mercurium:metallurgy/root",
+  "criteria": {
+    "gold_ingot": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:gold_ingot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.mercurium.wealth.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "minecraft:gold_ingot"
+    },
+    "title": {
+      "translate": "advancements.mercurium.wealth.title"
+    }
+  },
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "F": "#c:ingots/ferrum",
+    "I": "minecraft:iron_hoe",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "FF",
+    " I",
+    " S"
+  ],
+  "result": {
+    "id": "mercurium:ferrum_hoe"
+  }
+}

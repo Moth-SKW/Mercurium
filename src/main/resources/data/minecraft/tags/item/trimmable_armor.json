@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "mercurium:ferrum_helmet",
+    "mercurium:ferrum_chestplate",
+    "mercurium:ferrum_leggings",
+    "mercurium:ferrum_boots",
+    "mercurium:rose_gold_helmet",
+    "mercurium:rose_gold_chestplate",
+    "mercurium:rose_gold_leggings",
+    "mercurium:rose_gold_boots"
+  ]
+}

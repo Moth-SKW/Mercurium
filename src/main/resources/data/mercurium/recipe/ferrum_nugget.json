@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:ingots/ferrum"
+  ],
+  "result": {
+    "id": "mercurium:ferrum_nugget",
+    "count": 9
+  }
+}

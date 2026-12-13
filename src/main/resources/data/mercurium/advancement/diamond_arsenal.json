@@ -1,0 +1,21 @@
+{
+  "parent": "minecraft:story/shiny_gear",
+  "criteria": {
+    "sword": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "minecraft:diamond_sword" }] } },
+    "axe": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "minecraft:diamond_axe" }] } },
+    "spear": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "minecraft:diamond_spear" }] } },
+    "helmet": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "minecraft:diamond_helmet" }] } },
+    "chestplate": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "minecraft:diamond_chestplate" }] } },
+    "leggings": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "minecraft:diamond_leggings" }] } },
+    "boots": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [{ "items": "minecraft:diamond_boots" }] } }
+  },
+  "requirements": [["sword"], ["axe"], ["spear"], ["helmet"], ["chestplate"], ["leggings"], ["boots"]],
+  "display": {
+    "frame": "challenge",
+    "icon": { "id": "minecraft:diamond_spear", "count": 1 },
+    "title": { "translate": "advancements.mercurium.diamond_arsenal.title" },
+    "description": { "translate": "advancements.mercurium.diamond_arsenal.description" }
+  },
+  "rewards": { "experience": 100 },
+  "sends_telemetry_event": true
+}

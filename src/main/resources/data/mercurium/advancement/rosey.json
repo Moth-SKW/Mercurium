@@ -1,0 +1,28 @@
+{
+  "parent": "mercurium:wealth",
+  "criteria": {
+    "rose_gold_ingot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mercurium:rose_gold_ingot"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "advancements.mercurium.rosey.title"
+    },
+    "description": {
+      "translate": "advancements.mercurium.rosey.description"
+    },
+    "icon": {
+      "id": "mercurium:rose_gold_ingot",
+      "count": 1
+    }
+  },
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#c:ingots/aurum",
+    "#c:ingots/ferrum",
+    "#c:ingots/rose_gold"
+  ]
+}

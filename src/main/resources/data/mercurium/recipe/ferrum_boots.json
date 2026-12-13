@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "F": "#c:ingots/ferrum",
+    "I": "minecraft:iron_boots"
+  },
+  "pattern": [
+    "FIF",
+    "F F"
+  ],
+  "result": {
+    "id": "mercurium:ferrum_boots"
+  }
+}

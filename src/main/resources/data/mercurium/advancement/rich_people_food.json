@@ -1,0 +1,37 @@
+{
+  "parent": "mercurium:wealth_plus",
+  "criteria": {
+    "enchanted_golden_food": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:enchanted_golden_apple",
+              "mercurium:enchanted_golden_carrot",
+              "mercurium:enchanted_golden_potato",
+              "mercurium:enchanted_golden_beetroot",
+              "mercurium:enchanted_golden_glow_berries",
+              "mercurium:enchanted_golden_sweet_berries",
+              "mercurium:enchanted_glistering_melon_slice"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "frame": "goal",
+    "description": {
+      "translate": "advancements.mercurium.rich_people_food.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "minecraft:enchanted_golden_apple"
+    },
+    "title": {
+      "translate": "advancements.mercurium.rich_people_food.title"
+    }
+  },
+  "sends_telemetry_event": true
+}

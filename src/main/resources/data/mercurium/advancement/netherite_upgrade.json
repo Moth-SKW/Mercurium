@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:nether/obtain_ancient_debris",
+  "criteria": {
+    "netherite_ingot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:netherite_ingot"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_ingot",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.mercurium.netherite_upgrade.title"
+    },
+    "description": {
+      "translate": "advancements.mercurium.netherite_upgrade.description"
+    }
+  },
+  "sends_telemetry_event": true
+}

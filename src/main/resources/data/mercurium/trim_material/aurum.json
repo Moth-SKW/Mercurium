@@ -1,0 +1,10 @@
+{
+  "asset_name": "aurum",
+  "description": {
+    "color": "#A37333",
+    "translate": "trim_material.mercurium.aurum"
+  },
+  "override_armor_assets": {
+    "minecraft:gold": "aurum_darker"
+  }
+}

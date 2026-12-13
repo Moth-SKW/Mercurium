@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:story/smelt_iron",
+  "criteria": {
+    "ferrum_ingot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mercurium:ferrum"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "advancements.mercurium.ferrum_age.title"
+    },
+    "description": {
+      "translate": "advancements.mercurium.ferrum_age.description"
+    },
+    "icon": {
+      "id": "mercurium:ferrum",
+      "count": 1
+    }
+  },
+  "sends_telemetry_event": true
+}

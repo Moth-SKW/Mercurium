@@ -1,0 +1,10 @@
+{
+  "asset_name": "ferrum",
+  "description": {
+    "color": "#F5F9F8",
+    "translate": "trim_material.mercurium.ferrum"
+  },
+  "override_armor_assets": {
+    "minecraft:iron": "ferrum_darker"
+  }
+}

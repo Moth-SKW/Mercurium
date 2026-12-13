@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:story/smelt_iron",
+  "criteria": {
+    "iron_pickaxe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "minecraft:iron_pickaxe" }] }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_pickaxe",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.story.iron_tools.title"
+    },
+    "description": {
+      "translate": "advancements.story.iron_tools.description"
+    }
+  },
+  "requirements": [
+    [
+      "iron_pickaxe"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

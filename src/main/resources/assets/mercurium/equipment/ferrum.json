@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "mercurium:ferrum"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "mercurium:ferrum"
+      }
+    ]
+  }
+}

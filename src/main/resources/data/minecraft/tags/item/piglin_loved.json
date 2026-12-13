@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "#mercurium:piglin_barter_items",
+    "mercurium:rose_gold_nugget",
+    "mercurium:rose_gold_block",
+    "mercurium:rose_gold_sword",
+    "mercurium:rose_gold_shovel",
+    "mercurium:rose_gold_pickaxe",
+    "mercurium:rose_gold_axe",
+    "mercurium:rose_gold_hoe",
+    "mercurium:rose_gold_spear",
+    "mercurium:rose_gold_helmet",
+    "mercurium:rose_gold_chestplate",
+    "mercurium:rose_gold_leggings",
+    "mercurium:rose_gold_boots"
+  ]
+}
