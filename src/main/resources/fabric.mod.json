@@ -8,7 +8,7 @@
   "authors": [
     "Moth"
   ],
-  "license": "MIT",
+  "license": "BSL-1.0",
   "environment": "*",
   "depends": {
     "fabricloader": ">=${loader_version}",
